@@ -1,0 +1,18 @@
+# Python internals
+__pycache__/
+*.pyc
+
+# Data files
+AID_829_Assignment_1.pdf
+
+# Outputs and artifacts
+submission.zip
+accuracy.txt
+
+# Documentation
+*.md
+!README.md
+
+# OS generated files
+.DS_Store
+Thumbs.db
